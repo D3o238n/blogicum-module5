@@ -1,7 +1,23 @@
 # Блогикум. Часть 1
 
-Стартовые файлы задания: вёрстка в `html/`, автотесты и зависимости. Django-проект `blogicum/` нужно создать самостоятельно.
+Учебный проект Яндекс Практикума. Автор: Даниелян Дмитрий Арамович.
 
-Используйте Python 3.12 и зависимости из `requirements.txt` (Django 5.1.1). Виртуальное окружение создавайте командой `python3.12 -m venv venv` на macOS/Linux или `py -3.12 -m venv venv` на Windows.
+## Запуск
 
-После активации окружения проверьте `python --version` и выполните `python -m pip install -r requirements.txt`. Команда `python -m pytest` проверяет готовое решение первой части; до выполнения задания тесты не проходят.
+Рекомендуется Python 3.12. Локальные проверки выполнены на Python 3.10.11,
+Django 5.1.1. Создайте и активируйте виртуальное окружение, затем:
+
+```sh
+python -m pip install -r requirements.txt
+cd blogicum
+python manage.py migrate
+python manage.py runserver
+```
+
+Откройте http://127.0.0.1:8000/. Для входа в административную панель:
+`python manage.py createsuperuser`.
+
+## Проверка
+
+Из корня репозитория: `python -m pytest`.
+

@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}
+  {# Надо исправить: В эталонной верстке сделано именно так - заголовок, точка, пробел, дата #}
+  {{ post.location }}. {{ post.date }}
+{% endblock %}
+{% block content %}
+  {% include 'blog/includes/post_card.html' %}
+{% endblock %}
